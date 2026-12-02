@@ -1,0 +1,20 @@
+{
+  "test_start": "2020-01-02",
+  "test_end": "2025-12-31",
+  "test_sessions": 1508,
+  "best_overall_qlike": "EWMA 0.94",
+  "har_minus_ewma_block_intervals": {
+    "5": [
+      -0.03553,
+      0.12426
+    ],
+    "20": [
+      -0.03772,
+      0.12274
+    ],
+    "60": [
+      -0.04111,
+      0.12187
+    ]
+  }
+}

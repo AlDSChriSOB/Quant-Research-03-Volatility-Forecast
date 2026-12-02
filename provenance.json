@@ -1,0 +1,6 @@
+{
+  "sp500.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500&cosd=2017-01-01&coed=2025-12-31",
+    "sha256": "c953a834947844fadd96daaa6860e862fb16dc8b4952bf77c2456569e7c1bcd2"
+  }
+}
